@@ -1,0 +1,3 @@
+from services.application_status_service import update_application_status
+
+update_application_status()

@@ -1,0 +1,3 @@
+from services.view_interview_service import view_all_interviews
+
+view_all_interviews()

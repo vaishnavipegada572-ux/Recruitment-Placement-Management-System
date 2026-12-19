@@ -1,0 +1,3 @@
+from services.search_candidate_email_service import search_candidate_by_email
+
+search_candidate_by_email()

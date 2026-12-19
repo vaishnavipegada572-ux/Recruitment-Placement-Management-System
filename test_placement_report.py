@@ -1,0 +1,3 @@
+from reports.placement_report import generate_placement_report
+
+generate_placement_report()

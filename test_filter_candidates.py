@@ -1,0 +1,3 @@
+from services.filter_candidate_service import filter_candidates
+
+filter_candidates()

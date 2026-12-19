@@ -1,0 +1,3 @@
+from services.candidate_history_service import view_candidate_history
+
+view_candidate_history()

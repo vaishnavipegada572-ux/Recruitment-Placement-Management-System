@@ -1,0 +1,3 @@
+from reports.candidate_report import generate_candidate_report
+
+generate_candidate_report()
